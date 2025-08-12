@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voter ID registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header">
+        <div id="left_header" class="header_items">
+            <a href="https://election.gov.np/"><img src="logo1.png" alt="Main logo"></a>
+        </div>
+        <div id="mid_header" class="header_items">
+            <h2 style="color:red">ELECTION COMMISSION NEPAL</h2>
+            <div class="center">
+                <h5>Kantipath,Kathmandu</h5>
+            </div>
+        </div>
+        <div id="right_header" class="header_items">
+            <img src="electionCommissionlogo.png" alt="secondary logo">
+        </div>
+    </div>
+    <div id="main">
+        <form action="index.php" method="post" enctype="multipart/form-data" onsubmit="return formValidation()">
+            <div class="block">
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name">
+            </div>
+            <div class="block">
+                <label for="date">DOB:</label> 
+                <input type="date" name="date" id="date">
+            </div>
+            <div class="block">
+                <label for="state">State:</label>
+                <select name="state" id="state">
+                    <option value="bagmati">Bagmati</option>
+                    <option value="koshi">Koshi</option>
+                    <option value="madesh">Madesh</option>
+                    <option value="gandaki">Gandaki</option>
+                    <option value="lumbini">Lumbini</option>
+                    <option value="karnali">Karnali</option>
+                    <option value="sudurpashcim">Sudurpashcim</option>
+                </select>
+            </div>
+            <div class="block">
+                <label for="district">District:</label>
+                <select name="district" id="district">
+                        <option value="kathmandu">Kathmandu</option>
+                        <option value="bhaktapur">Bhaktapur</option>
+                        <option value="chitwan">Chitwan</option>
+                        <option value="dhading">Dhading</option>
+                        <option value="dolakha">Dolakha</option>
+                        <option value="kavre">Kavre</option>
+                        <option value="lalitpur">Lalitpur</option>
+                </select>
+            </div>
+            <div class="block">
+                <label for="municipality">Municipality:</label>
+                <select name="municipality" id="municipality">
+                    <option value="kathmandu">Kathmandu</option>
+                    <option value="budhanilantha">Budhanilantha</option>
+                    <option value="chandragiri">Chandragiri</option>
+                    <option value="kritipur">Kritipur</option>
+                    <option value="nagarjun">Nagarjun</option>
+                </select>
+            </div>
+            <div class="block">
+                <label for="ward">Ward Number:</label>
+                <select name="ward" id="ward">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                </select>
+            </div>
+            <div class="block">
+                <label for="photo">Photo:</label>
+                <input type="file" name="photo" id="photo">
+            </div>
+            <div class="block">
+                <label for="citizenship">Citizenship:</label>
+                <input type="file" name="citizenship" id="citizenship">
+            </div>
+            <div class="block">
+                <label for="nid">NID:</label>
+                <input type="file" name="nid" id="nid">
+            </div>
+            <div class="block">
+                <input type="submit" name="submit" id="submit">
+            </div>
+        </form>
+    </div>
+    <div id="footer">
+        <div id="left_footer">
+            <img src="electionCommissionlogo.png" alt="election logo">
+            <p>kantipath, Kathmandu</p>
+            <p>Phone: (977-1) 5328663</p>
+            <p>Mail: info@election.gov.np</p>
+        </div>
+        <div id="line"></div>
+        <div id="mid_footer">
+            <div id="mid_header_footer"><h3>Other links</h3></div>
+            <div class="links">
+                    <a href="https://mof.gov.np/">Ministry of finance</a>
+                    <a href="https://www.opmcm.gov.np/">Ministry of Prime Minister</a><br>
+                    <a href="https://moha.gov.np/">Ministry of home affairs</a>
+                    <a href="https://www.mofaga.gov.np/">Ministry of Federal affairs</a>     
+            </div>
+        </div>
+        <div id="right_footer">
+            <div id="right_header">
+                <h3>Social Media links</h3>
+            </div>
+            <div id="logos">
+                <a href="https://x.com/ECNOfficial"><img src="twitter.png" alt="twitter"></a>
+                <a href="https://www.facebook.com/ecnofficial/"><img src="fblogo.png" alt="facebook"></a>
+                <a href="https://www.youtube.com/channel/UCQ1iYWQDmp5cAB-bb-107AQ"><img src="ytlogo.png" alt="youtube"></a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
